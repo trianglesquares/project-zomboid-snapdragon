@@ -1,5 +1,11 @@
 # Project Zomboid graphics fix for Snapdragon PCs
 
+This fix was found and shared by u/SenatorOfBiscuits in the Reddit post
+[Instructions for ARM64 users (Snapdragon, Win11)](https://www.reddit.com/r/projectzomboid/comments/1yas0y2/instructions_for_arm64_users_snapdragon_win11/)
+on r/projectzomboid: using mesa-dist-win's x64 `opengl32.dll` and `libgallium_wgl.dll` with
+`GALLIUM_DRIVER=zink` and `mesa_glthread=true`, and starting the game through Steam's Launch Options.
+All credit for the method goes to u/SenatorOfBiscuits; this script only automates their steps.
+
 If you play Project Zomboid on a Windows on Arm PC with a Snapdragon X processor (a Surface Laptop 7 or
 another Copilot+ PC, for example), the world may render as garbage: sprite sheets where the map should be,
 black patches, red and white checkerboards, or a freeze at "Click to start" / "Press to play". This script
@@ -84,10 +90,5 @@ Launch Options.
 - Mesa is MIT-licensed and made by the Mesa project. The Windows builds come from
   [pal1000/mesa-dist-win](https://github.com/pal1000/mesa-dist-win), version 26.3.1. The script
   downloads them from that project's GitHub releases rather than bundling them.
-- The fix itself was found and shared by u/SenatorOfBiscuits in the Reddit post
-  [Instructions for ARM64 users (Snapdragon, Win11)](https://www.reddit.com/r/projectzomboid/comments/1yas0y2/instructions_for_arm64_users_snapdragon_win11/)
-  on r/projectzomboid: using mesa-dist-win's x64 `opengl32.dll` and `libgallium_wgl.dll` with
-  `GALLIUM_DRIVER=zink` and `mesa_glthread=true`, and starting the game through Steam's Launch Options.
-  All credit for the method goes to u/SenatorOfBiscuits; this script only automates their steps.
 - This script and README: MIT license, copyright (c) 2026 the PZ-Snapdragon-Fix contributors. See `LICENSE` in the
   repository.
